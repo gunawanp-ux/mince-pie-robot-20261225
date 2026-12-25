@@ -1,5 +1,7 @@
 # The Crumbs Are Classified
 
+[![make.fun](https://make.fun/badge/u-cell-four-blame-the-robot-the-mince-pie-excuse-off-f2eea8cf.svg)](https://make.fun/bounty/u-cell-four-blame-the-robot-the-mince-pie-excuse-off-f2eea8cf)
+
 ![Rank](https://make.fun/badge/u-cell-four-blame-the-robot-the-mince-pie-excuse-off-f2eea8cf/gunawanp-ux/mince-pie-robot-20261225/rank.svg)
 ![Reward](https://make.fun/badge/u-cell-four-blame-the-robot-the-mince-pie-excuse-off-f2eea8cf/gunawanp-ux/mince-pie-robot-20261225/reward.svg)
 
